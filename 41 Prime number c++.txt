@@ -1,0 +1,19 @@
+#include <bits/stdc++.h>
+#include <iostream>
+using namespace std;
+
+void IsPrime(int n){
+    for(int i = 2; i*i <= n; i++){
+        if(n % i == 0){
+            cout << "non prime number" << endl;
+        }else{
+            cout << "prime number" << endl;
+        }
+    }
+    
+}
+int main() {
+	int n = 5;
+	IsPrime(n);
+    return 0;
+}
